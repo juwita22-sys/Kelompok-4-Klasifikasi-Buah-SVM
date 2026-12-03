@@ -11,4 +11,6 @@ Klasifikasi jenis buah menggunakan ekstraksi fitur HSV dan HOG dengan algoritma 
 4. Juwita Joy Meilin                 09011282429116
 ```
 
-
+Isi Github 
+1. Proposal: Kelompok 4_Klasifikasi Jenis Buah Berbasis Ekstraksi Fitur Warna HSV dan Bentuk HOG Menggunakan SVM
+2. Kode Google Collab: Klasifikasi Buah_Pengenalan Pola.ipynb

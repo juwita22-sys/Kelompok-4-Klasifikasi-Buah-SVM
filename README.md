@@ -1,8 +1,14 @@
-# Kelompok-4-Klasifikasi-Buah-SVM
+# Kelompok-4-Klasifikasi-Buah-SVM | Mata Kuliah Pengenalan Pola
 Klasifikasi jenis buah menggunakan ekstraksi fitur HSV dan HOG dengan algoritma SVM
 
-Nama & NIM anggota:
-Theresia Ganda Rossiana Simbolon (09011282429089)
-Made Rengganis Atikah (09011282429102) 
-Salsabila Kheiza Syaputri (09011282429113)
-Juwita Joy Meilin (09011282429116).
+ 
+
+```text
+           Nama Anggota                   NIM
+1. Theresia Ganda Rossiana Simbolon  09011282429089
+2. Made Rengganis Atikah             09011282429102
+3. Salsabila Kheiza Syaputri         09011282429113
+4. Juwita Joy Meilin                 09011282429116
+```
+
+

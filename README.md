@@ -14,3 +14,5 @@ Klasifikasi jenis buah menggunakan ekstraksi fitur HSV dan HOG dengan algoritma 
 Isi Github 
 1. Proposal: Kelompok 4_Klasifikasi Jenis Buah Berbasis Ekstraksi Fitur Warna HSV dan Bentuk HOG Menggunakan SVM
 2. Kode Google Collab: Klasifikasi Buah_Pengenalan Pola.ipynb
+
+LINK CANVA: https://canva.link/d1jnmvt5x8zany7
